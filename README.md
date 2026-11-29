@@ -81,7 +81,7 @@ The app finds the PC or phone again if the router gives it a new address.
 - **webOS 3 and 4 (2016–2019 TVs):** their web engine (Chromium 38 and 53) is too old for VI
   Translator's usual TV page, so the PC or phone serves them a copy made for old browsers. That
   needs an up-to-date VI Translator on the PC or phone; with an older one the TV says to update it
-  (before 1.1.6 it connected anyway, and the PC or phone showed the TV connecting and dropping over
+  (before 1.2.1 it connected anyway, and the PC or phone showed the TV connecting and dropping over
   and over). The screen saver settings below are for webOS 5 and newer, so on these TVs it may still
   come after some minutes without a remote key. webOS 1 and 2 can't run the app: it says so.
 
