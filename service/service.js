@@ -259,7 +259,9 @@ function ask(pc, token, ms, done) {
   get(pc, "/tv.json?h=&t=" + encodeURIComponent(token), ms, 4 << 20, function (status, body) {
     if (status === 403) return done("removed");
     if (status !== 200 || body.indexOf('"areas"') < 0) return done("unreachable");
-    done(body.indexOf('"overlays":false') >= 0 ? "overlays_off" : "ok");
+    // (legacy: it serves its TV page to old TV browsers too, webOS 3 and 4: VI Translator apps from
+    // late 2026 on)
+    done(body.indexOf('"overlays":false') >= 0 ? "overlays_off" : "ok", body.indexOf('"legacy_page":true') >= 0);
   });
 }
 
@@ -276,8 +278,8 @@ function checkPc(message) {
 service.register("ask", function (message) {
   var pc = checkPc(message);
   if (!pc) return;
-  ask(pc, message.payload.token, 6000, function (state) {
-    message.respond({ returnValue: true, state: state });
+  ask(pc, message.payload.token, 6000, function (state, legacy) {
+    message.respond({ returnValue: true, state: state, legacy: !!legacy });
   });
 });
 

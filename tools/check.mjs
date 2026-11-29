@@ -1,8 +1,8 @@
-// Checks that the code parses on the oldest TVs this app runs on (webOS 5: Chromium 68, Node.js 8.12):
-// - app/js: ES2018 at most (Chromium 68 has it; no optional chaining, no ??, no class fields);
-// - service: ES2017 at most (Node.js 8.12);
+// Checks that the code parses on the oldest TVs this app runs on:
+// - app/js and the service: ES5 (webOS 3: Chromium 38, and its services' old Node.js);
 // - and, when the desktop app's repo is next to this one, its TV page (ui/tv.html, ui/common.js),
-//   which the TV loads from the PC: the same limit, or it won't draw on webOS 5 and 6.
+//   which the TV loads from the PC: ES2018 at most, or it won't draw on webOS 5 and 6 (webOS 3 and
+//   4 get the page made for old browsers, client-core's web/legacy/, checked there).
 //
 //   node tools/check.mjs [path to the desktop repo]
 import { readFileSync, readdirSync, existsSync } from "node:fs";
@@ -12,9 +12,10 @@ import { homedir } from "node:os";
 import * as acorn from "acorn";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-/** the newest JavaScript webOS 5 runs: Chromium 68 for web pages, Node.js 8.12 for services */
+/** the app's own code and service: webOS 3 (Chromium 38, an old Node.js) */
+const APP = 5;
+/** the PC's usual TV page: webOS 5 (Chromium 68) */
 const WEB = 2018;
-const NODE = 2017;
 let failed = false;
 
 function check(name, code, es = WEB) {
@@ -28,9 +29,9 @@ function check(name, code, es = WEB) {
 }
 
 for (const f of readdirSync(join(root, "app", "js")).filter((f) => f.endsWith(".js"))) {
-  check(`app/js/${f}`, readFileSync(join(root, "app", "js", f), "utf8"));
+  check(`app/js/${f}`, readFileSync(join(root, "app", "js", f), "utf8"), APP);
 }
-check("service/service.js", readFileSync(join(root, "service", "service.js"), "utf8"), NODE);
+check("service/service.js", readFileSync(join(root, "service", "service.js"), "utf8"), APP);
 
 const desktop = process.argv[2] || join(homedir(), "RustroverProjects", "vi-translator-desktop");
 if (existsSync(join(desktop, "ui", "tv.html"))) {

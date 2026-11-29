@@ -50,6 +50,21 @@
   var GLOBE = "🌐";
 
   var sys = window.webOSSystem || window.PalmSystem || null;
+
+  /**
+   * The TV's web engine: webOS 3 has Chromium 38, webOS 4 has 53, webOS 5 has 68 (0: not said).
+   * - older than 68 (webOS 3 and 4): the PC's usual TV page can't run here. A PC or phone app that
+   *   has the page made for old browsers says so in tv.json ("legacy" from the service) and serves
+   *   it; with an older app the TV says to update it, and loads no page (it never drew there, and
+   *   the PC saw this TV connecting and dropping over and over, only from the check every 10 s).
+   * - older than 38 (webOS 1 and 2): too old for the app: it says so, and doesn't pair.
+   */
+  var chrome = (function () {
+    var m = String(navigator.userAgent || "").match(/Chrome\/(\d+)/);
+    return m ? Number(m[1]) : 0;
+  })();
+  var oldBrowser = chrome > 0 && chrome < 68;
+  var tooOld = chrome > 0 && chrome < 38;
   var $ = function (id) {
     return document.getElementById(id);
   };
@@ -89,7 +104,7 @@
   }
 
   function connected() {
-    return !!(load("pc") && load("token"));
+    return !tooOld && !!(load("pc") && load("token"));
   }
 
   // ---- strings ----------------------------------------------------------------------------
@@ -364,6 +379,13 @@
     $("pictureStatus").textContent = pictureNote;
     $("details").textContent = details();
     paintNote();
+    if (tooOld) {
+      $("enterCode").textContent = t("too_old");
+      $("whereOnPc").textContent = "";
+      $("thisTv").textContent = t("this_tv", tvName);
+      $("code").textContent = "";
+      return;
+    }
     if (!on) {
       $("enterCode").textContent = t("enter_code");
       $("whereOnPc").textContent = t("where_on_pc");
@@ -372,14 +394,18 @@
       return;
     }
     var pc = load("pc_name") || "PC";
-    var color = "var(--orange)";
+    // (colours as such: webOS 3 has no CSS variables)
+    var color = "#ff9a4a";
     var text = t("looking_for", pc);
     if (state === "ok") {
-      color = "var(--neon)";
+      color = "#3ef0d8";
       text = t("connected_to", pc);
     } else if (state === "overlays_off") {
-      color = "var(--warn)";
+      color = "#ffb35c";
       text = t("overlays_off", pc);
+    } else if (state === "pc_old") {
+      color = "#ffb35c";
+      text = t("update_pc", pc);
     }
     $("dot").style.background = color;
     $("statusText").textContent = text;
@@ -537,7 +563,7 @@
 
   function startPairing() {
     // (only once the TV's name is known: the PC shows it)
-    if (pairing || connected() || !nameRead) return;
+    if (tooOld || pairing || connected() || !nameRead) return;
     clearTimeout(pairRetry);
     pairing = luna(SERVICE + "pair", { subscribe: true, id: appId(), name: tvName }, function (r) {
       if (!r || r.returnValue === false) {
@@ -576,6 +602,10 @@
   /** a question to the PC on its way (one at a time) */
   var asking = false;
   var shownUrl = "";
+  /** each ask to the service, numbered; one that gets no answer this long is asked again */
+  var asks = 0;
+  var askGuard = null;
+  var ASK_GUARD_MS = 15000;
 
   /** The TV page, with this TV's key. */
   function pageUrl(pc, token) {
@@ -591,6 +621,9 @@
   function stopOverlay() {
     clearTimeout(checking);
     checking = null;
+    clearTimeout(askGuard);
+    asks++; // (an answer still on its way is ignored)
+    asking = false;
     state = "unreachable";
     unreachable = 0;
     show("");
@@ -678,17 +711,37 @@
     var pc = load("pc");
     var token = load("token");
     asking = true;
+    var mine = ++asks;
+    // (the service's answer never came, as when webOS stopped the service meanwhile: given up and
+    // asked again, or "asking" would stay on and the checks stop for good)
+    clearTimeout(askGuard);
+    askGuard = setTimeout(function () {
+      if (mine !== asks) return;
+      asks++;
+      asking = false;
+      check();
+    }, ASK_GUARD_MS);
     luna(SERVICE + "ask", { pc: pc, token: token }, function (r) {
+      if (mine !== asks) return; // (an answer to an ask given up on)
+      clearTimeout(askGuard);
       asking = false;
       // (changed meanwhile: asked again about the new one, its check skipped while this one was out)
       if (pc !== load("pc") || token !== load("token")) return check();
       var s = (r && r.state) || "unreachable";
+      var was = state;
       state = s;
       if (s === "removed") {
         forgetHere();
         return;
       }
-      if (s === "ok" || s === "overlays_off") {
+      if ((s === "ok" || s === "overlays_off") && oldBrowser && !r.legacy) {
+        // (an app that has no page for this TV's browser: nothing loaded, the TV says to update it,
+        // shown over the game the first time)
+        if (was !== "pc_old" && !panelShown) showPanel();
+        state = "pc_old";
+        unreachable = 0;
+        show("");
+      } else if (s === "ok" || s === "overlays_off") {
         unreachable = 0;
         show(pageUrl(pc, token));
         reviveIfQuiet();

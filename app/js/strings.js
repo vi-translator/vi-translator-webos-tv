@@ -17,7 +17,9 @@ var STRINGS = {
   "no_picture": "No picture from {0}. Make sure the console is on, or pick another input.",
   "waiting_source": "Waiting for VI Translator on your phone or PC. Keep the app open.",
   "exit": "Exit",
-  "back_again": "Press Back again to exit"
+  "back_again": "Press Back again to exit",
+  "too_old": "This TV's webOS is too old for VI Translator. It needs webOS 3 or newer (LG TVs from 2016 on).",
+  "update_pc": "{0} needs an update to show translations on this TV: update VI Translator there."
  },
  "ar": {
   "enter_code": "أدخل هذا الرمز في VI Translator على الكمبيوتر أو الهاتف",
@@ -36,7 +38,9 @@ var STRINGS = {
   "no_picture": "لا تصل صورة من {0}. تأكد أن جهاز اللعب يعمل، أو اختر مدخلاً آخر.",
   "waiting_source": "في انتظار VI Translator على هاتفك أو الكمبيوتر. أبقِ التطبيق مفتوحًا.",
   "exit": "خروج",
-  "back_again": "اضغط «رجوع» مرة أخرى للخروج"
+  "back_again": "اضغط «رجوع» مرة أخرى للخروج",
+  "too_old": "نظام webOS في هذا التلفزيون أقدم من أن يشغّل VI Translator. يحتاج webOS 3 أو أحدث (تلفزيونات LG من 2016 وما بعدها).",
+  "update_pc": "يحتاج {0} إلى تحديث ليعرض الترجمة على هذا التلفزيون: حدّث VI Translator هناك."
  },
  "es-419": {
   "enter_code": "Escribe este código en VI Translator en tu PC o celular",
@@ -55,7 +59,9 @@ var STRINGS = {
   "no_picture": "No hay imagen de {0}. Revisa que la consola esté encendida o elige otra entrada.",
   "waiting_source": "Esperando a VI Translator en tu celular o PC. Mantén la app abierta.",
   "exit": "Salir",
-  "back_again": "Presiona Atrás otra vez para salir"
+  "back_again": "Presiona Atrás otra vez para salir",
+  "too_old": "La versión de webOS de este televisor es demasiado antigua para VI Translator. Necesita webOS 3 o posterior (televisores LG de 2016 en adelante).",
+  "update_pc": "{0} necesita una actualización para mostrar las traducciones en esta TV: actualiza VI Translator ahí."
  },
  "zh-Hans": {
   "enter_code": "在电脑或手机上的 VI Translator 中输入此代码",
@@ -74,7 +80,9 @@ var STRINGS = {
   "no_picture": "{0} 没有画面。请确认游戏机已开启，或选择其他输入源。",
   "waiting_source": "正在等待手机或电脑上的 VI Translator。请保持应用打开。",
   "exit": "退出",
-  "back_again": "再按一次返回键退出"
+  "back_again": "再按一次返回键退出",
+  "too_old": "这台电视的 webOS 版本太旧，无法运行 VI Translator。需要 webOS 3 或更新版本（2016 年及以后的 LG 电视）。",
+  "update_pc": "{0} 需要更新才能在这台电视上显示翻译：请在那里更新 VI Translator。"
  },
  "zh-Hant": {
   "enter_code": "在電腦或手機上的 VI Translator 中輸入此代碼",
@@ -93,7 +101,9 @@ var STRINGS = {
   "no_picture": "{0} 沒有畫面。請確認遊戲機已開啟，或選擇其他輸入來源。",
   "waiting_source": "正在等待手機或電腦上的 VI Translator。請讓應用程式保持開啟。",
   "exit": "結束",
-  "back_again": "再按一次返回鍵即可結束"
+  "back_again": "再按一次返回鍵即可結束",
+  "too_old": "這台電視的 webOS 版本太舊，無法執行 VI Translator。需要 webOS 3 或更新版本（2016 年及以後的 LG 電視）。",
+  "update_pc": "{0} 需要更新才能在這台電視上顯示翻譯：請在那裡更新 VI Translator。"
  },
  "bn": {
   "enter_code": "আপনার পিসি বা ফোনে VI Translator-এ এই কোডটি লিখুন",
@@ -112,7 +122,9 @@ var STRINGS = {
   "no_picture": "{0} থেকে কোনো ছবি আসছে না। কনসোল চালু আছে কিনা দেখুন, বা অন্য ইনপুট বেছে নিন।",
   "waiting_source": "আপনার ফোন বা পিসিতে VI Translator-এর জন্য অপেক্ষা করা হচ্ছে। অ্যাপটি খোলা রাখুন।",
   "exit": "প্রস্থান",
-  "back_again": "প্রস্থান করতে আবার Back চাপুন"
+  "back_again": "প্রস্থান করতে আবার Back চাপুন",
+  "too_old": "এই টিভির webOS VI Translator-এর জন্য খুব পুরোনো। এর জন্য webOS 3 বা নতুন সংস্করণ লাগবে (2016 সাল থেকে LG টিভি)।",
+  "update_pc": "এই টিভিতে অনুবাদ দেখাতে {0}-এ আপডেট দরকার: সেখানে VI Translator আপডেট করুন।"
  },
  "cs": {
   "enter_code": "Zadejte tento kód ve VI Translator na počítači nebo telefonu",
@@ -131,7 +143,9 @@ var STRINGS = {
   "no_picture": "Z {0} nepřichází obraz. Zkontrolujte, že je konzole zapnutá, nebo zvolte jiný vstup.",
   "waiting_source": "Čeká se na VI Translator v telefonu nebo PC. Nechte aplikaci otevřenou.",
   "exit": "Ukončit",
-  "back_again": "Dalším stisknutím Zpět aplikaci ukončíte"
+  "back_again": "Dalším stisknutím Zpět aplikaci ukončíte",
+  "too_old": "webOS tohoto televizoru je pro VI Translator příliš starý. Je potřeba webOS 3 nebo novější (televizory LG od roku 2016).",
+  "update_pc": "{0} potřebuje aktualizaci, aby na této televizi zobrazoval překlady: aktualizujte tam VI Translator."
  },
  "de": {
   "enter_code": "Gib diesen Code in VI Translator auf deinem PC oder Handy ein",
@@ -150,7 +164,9 @@ var STRINGS = {
   "no_picture": "Kein Bild von {0}. Prüfe, ob die Konsole an ist, oder wähle einen anderen Eingang.",
   "waiting_source": "Warte auf VI Translator auf deinem Handy oder PC. Lass die App geöffnet.",
   "exit": "Beenden",
-  "back_again": "Drücke erneut Zurück zum Beenden"
+  "back_again": "Drücke erneut Zurück zum Beenden",
+  "too_old": "Das webOS dieses Fernsehers ist zu alt für VI Translator. Es braucht webOS 3 oder neuer (LG-Fernseher ab 2016).",
+  "update_pc": "{0} braucht ein Update, um Übersetzungen auf diesem Fernseher zu zeigen: Aktualisiere dort VI Translator."
  },
  "el": {
   "enter_code": "Πληκτρολογήστε αυτόν τον κωδικό στο VI Translator στον υπολογιστή ή στο κινητό σας",
@@ -169,7 +185,9 @@ var STRINGS = {
   "no_picture": "Δεν υπάρχει εικόνα από {0}. Βεβαιωθείτε ότι η κονσόλα είναι ανοιχτή ή επιλέξτε άλλη είσοδο.",
   "waiting_source": "Αναμονή για το VI Translator στο τηλέφωνο ή τον υπολογιστή σας. Κρατήστε την εφαρμογή ανοιχτή.",
   "exit": "Έξοδος",
-  "back_again": "Πατήστε ξανά Πίσω για έξοδο"
+  "back_again": "Πατήστε ξανά Πίσω για έξοδο",
+  "too_old": "Το webOS αυτής της τηλεόρασης είναι πολύ παλιό για το VI Translator. Χρειάζεται webOS 3 ή νεότερο (τηλεοράσεις LG από το 2016 και μετά).",
+  "update_pc": "Το {0} χρειάζεται ενημέρωση για να δείχνει μεταφράσεις σε αυτή την τηλεόραση: ενημερώστε εκεί το VI Translator."
  },
  "es": {
   "enter_code": "Introduce este código en VI Translator en tu PC o móvil",
@@ -188,7 +206,9 @@ var STRINGS = {
   "no_picture": "No hay imagen de {0}. Comprueba que la consola esté encendida o elige otra entrada.",
   "waiting_source": "Esperando a VI Translator en tu móvil o PC. Mantén la app abierta.",
   "exit": "Salir",
-  "back_again": "Pulsa Atrás otra vez para salir"
+  "back_again": "Pulsa Atrás otra vez para salir",
+  "too_old": "La versión de webOS de este televisor es demasiado antigua para VI Translator. Necesita webOS 3 o posterior (televisores LG de 2016 en adelante).",
+  "update_pc": "{0} necesita una actualización para mostrar las traducciones en este televisor: actualiza VI Translator allí."
  },
  "es-MX": {
   "enter_code": "Escribe este código en VI Translator en tu PC o celular",
@@ -207,7 +227,9 @@ var STRINGS = {
   "no_picture": "No hay imagen de {0}. Revisa que la consola esté encendida o elige otra entrada.",
   "waiting_source": "Esperando a VI Translator en tu celular o PC. Mantén la app abierta.",
   "exit": "Salir",
-  "back_again": "Presiona Atrás otra vez para salir"
+  "back_again": "Presiona Atrás otra vez para salir",
+  "too_old": "La versión de webOS de este televisor es demasiado antigua para VI Translator. Necesita webOS 3 o posterior (televisores LG de 2016 en adelante).",
+  "update_pc": "{0} necesita una actualización para mostrar las traducciones en esta TV: actualiza VI Translator ahí."
  },
  "fa": {
   "enter_code": "این کد را در VI Translator روی رایانه یا گوشی وارد کنید",
@@ -226,7 +248,9 @@ var STRINGS = {
   "no_picture": "تصویری از {0} نمی‌رسد. مطمئن شوید کنسول روشن است، یا ورودی دیگری انتخاب کنید.",
   "waiting_source": "در انتظار VI Translator روی گوشی یا رایانهٔ شما. برنامه را باز نگه دارید.",
   "exit": "خروج",
-  "back_again": "برای خروج دوباره «بازگشت» را بزنید"
+  "back_again": "برای خروج دوباره «بازگشت» را بزنید",
+  "too_old": "نسخهٔ webOS این تلویزیون برای VI Translator خیلی قدیمی است. به webOS 3 یا جدیدتر نیاز دارد (تلویزیون‌های LG از ۲۰۱۶ به بعد).",
+  "update_pc": "{0} برای نمایش ترجمه روی این تلویزیون به به‌روزرسانی نیاز دارد: VI Translator را آنجا به‌روز کنید."
  },
  "fil": {
   "enter_code": "Ilagay ang code na ito sa VI Translator sa iyong PC o phone",
@@ -245,7 +269,9 @@ var STRINGS = {
   "no_picture": "Walang larawan mula sa {0}. Tiyaking naka-on ang console, o pumili ng ibang input.",
   "waiting_source": "Hinihintay ang VI Translator sa iyong phone o PC. Panatilihing bukas ang app.",
   "exit": "Lumabas",
-  "back_again": "Pindutin muli ang Back para lumabas"
+  "back_again": "Pindutin muli ang Back para lumabas",
+  "too_old": "Masyadong luma ang webOS ng TV na ito para sa VI Translator. Kailangan nito ang webOS 3 o mas bago (mga LG TV mula 2016).",
+  "update_pc": "Kailangang i-update ang {0} para maipakita ang mga salin sa TV na ito: i-update doon ang VI Translator."
  },
  "fr": {
   "enter_code": "Saisissez ce code dans VI Translator sur votre PC ou téléphone",
@@ -264,7 +290,9 @@ var STRINGS = {
   "no_picture": "Aucune image de {0}. Vérifie que la console est allumée, ou choisis une autre entrée.",
   "waiting_source": "En attente de VI Translator sur votre téléphone ou PC. Gardez l’app ouverte.",
   "exit": "Quitter",
-  "back_again": "Appuyez de nouveau sur Retour pour quitter"
+  "back_again": "Appuyez de nouveau sur Retour pour quitter",
+  "too_old": "Le webOS de ce téléviseur est trop ancien pour VI Translator. Il faut webOS 3 ou plus récent (téléviseurs LG à partir de 2016).",
+  "update_pc": "{0} doit être mis à jour pour afficher les traductions sur ce téléviseur : mets à jour VI Translator dessus."
  },
  "hi": {
   "enter_code": "अपने पीसी या फ़ोन पर VI Translator में यह कोड डालें",
@@ -283,7 +311,9 @@ var STRINGS = {
   "no_picture": "{0} से कोई तस्वीर नहीं आ रही। देखें कि कंसोल चालू है, या कोई दूसरा इनपुट चुनें।",
   "waiting_source": "आपके फ़ोन या पीसी पर VI Translator का इंतज़ार है। ऐप खुला रखें।",
   "exit": "बाहर निकलें",
-  "back_again": "बाहर निकलने के लिए फिर से Back दबाएँ"
+  "back_again": "बाहर निकलने के लिए फिर से Back दबाएँ",
+  "too_old": "इस टीवी का webOS VI Translator के लिए बहुत पुराना है। इसके लिए webOS 3 या नया चाहिए (2016 और उसके बाद के LG टीवी)।",
+  "update_pc": "इस टीवी पर अनुवाद दिखाने के लिए {0} को अपडेट चाहिए: वहाँ VI Translator अपडेट करें।"
  },
  "id": {
   "enter_code": "Masukkan kode ini di VI Translator di PC atau ponsel Anda",
@@ -302,7 +332,9 @@ var STRINGS = {
   "no_picture": "Tidak ada gambar dari {0}. Pastikan konsol menyala, atau pilih input lain.",
   "waiting_source": "Menunggu VI Translator di ponsel atau PC Anda. Biarkan aplikasi tetap terbuka.",
   "exit": "Keluar",
-  "back_again": "Tekan Kembali sekali lagi untuk keluar"
+  "back_again": "Tekan Kembali sekali lagi untuk keluar",
+  "too_old": "webOS TV ini terlalu lama untuk VI Translator. Diperlukan webOS 3 atau yang lebih baru (TV LG mulai 2016).",
+  "update_pc": "{0} perlu diperbarui untuk menampilkan terjemahan di TV ini: perbarui VI Translator di sana."
  },
  "it": {
   "enter_code": "Inserisci questo codice in VI Translator sul PC o sul telefono",
@@ -321,7 +353,9 @@ var STRINGS = {
   "no_picture": "Nessuna immagine da {0}. Controlla che la console sia accesa, o scegli un altro ingresso.",
   "waiting_source": "In attesa di VI Translator sul telefono o sul PC. Tieni l’app aperta.",
   "exit": "Esci",
-  "back_again": "Premi di nuovo Indietro per uscire"
+  "back_again": "Premi di nuovo Indietro per uscire",
+  "too_old": "Il webOS di questo televisore è troppo vecchio per VI Translator. Serve webOS 3 o successivo (TV LG dal 2016 in poi).",
+  "update_pc": "{0} ha bisogno di un aggiornamento per mostrare le traduzioni su questa TV: aggiorna lì VI Translator."
  },
  "ja": {
   "enter_code": "PC またはスマートフォンの VI Translator にこのコードを入力してください",
@@ -340,7 +374,9 @@ var STRINGS = {
   "no_picture": "{0} から映像が来ていません。ゲーム機の電源を確認するか、別の入力を選んでください。",
   "waiting_source": "スマートフォンまたは PC の VI Translator を待っています。アプリを開いたままにしてください。",
   "exit": "終了",
-  "back_again": "もう一度戻るを押すと終了します"
+  "back_again": "もう一度戻るを押すと終了します",
+  "too_old": "このテレビの webOS は古すぎるため、VI Translator を使えません。webOS 3 以降（2016 年以降の LG テレビ）が必要です。",
+  "update_pc": "このテレビに翻訳を表示するには {0} の更新が必要です。そちらで VI Translator を更新してください。"
  },
  "ko": {
   "enter_code": "PC 또는 휴대폰의 VI Translator에 이 코드를 입력하세요",
@@ -359,7 +395,9 @@ var STRINGS = {
   "no_picture": "{0}에서 화면이 오지 않습니다. 콘솔이 켜져 있는지 확인하거나 다른 입력을 선택하세요.",
   "waiting_source": "휴대폰 또는 PC의 VI Translator를 기다리는 중입니다. 앱을 열어 두세요.",
   "exit": "종료",
-  "back_again": "종료하려면 뒤로 버튼을 한 번 더 누르세요"
+  "back_again": "종료하려면 뒤로 버튼을 한 번 더 누르세요",
+  "too_old": "이 TV의 webOS는 VI Translator를 실행하기에 너무 오래되었습니다. webOS 3 이상(2016년 이후 LG TV)이 필요합니다.",
+  "update_pc": "이 TV에 번역을 표시하려면 {0}을(를) 업데이트해야 합니다. 그곳에서 VI Translator를 업데이트하세요."
  },
  "mr": {
   "enter_code": "तुमच्या पीसी किंवा फोनवरील VI Translator मध्ये हा कोड टाका",
@@ -378,7 +416,9 @@ var STRINGS = {
   "no_picture": "{0} मधून चित्र येत नाही. कन्सोल चालू आहे का ते पाहा, किंवा दुसरे इनपुट निवडा.",
   "waiting_source": "तुमच्या फोन किंवा पीसीवरील VI Translator ची वाट पाहत आहे. ॲप उघडे ठेवा.",
   "exit": "बाहेर पडा",
-  "back_again": "बाहेर पडण्यासाठी पुन्हा Back दाबा"
+  "back_again": "बाहेर पडण्यासाठी पुन्हा Back दाबा",
+  "too_old": "या टीव्हीचे webOS VI Translator साठी खूप जुने आहे. यासाठी webOS 3 किंवा नवीन हवे (2016 पासूनचे LG टीव्ही).",
+  "update_pc": "या टीव्हीवर भाषांतर दाखवण्यासाठी {0} ला अपडेट हवे: तिथे VI Translator अपडेट करा."
  },
  "ms": {
   "enter_code": "Masukkan kod ini dalam VI Translator pada PC atau telefon anda",
@@ -397,7 +437,9 @@ var STRINGS = {
   "no_picture": "Tiada gambar daripada {0}. Pastikan konsol dihidupkan, atau pilih input lain.",
   "waiting_source": "Menunggu VI Translator pada telefon atau PC anda. Biarkan aplikasi terbuka.",
   "exit": "Keluar",
-  "back_again": "Tekan Kembali sekali lagi untuk keluar"
+  "back_again": "Tekan Kembali sekali lagi untuk keluar",
+  "too_old": "webOS TV ini terlalu lama untuk VI Translator. Ia memerlukan webOS 3 atau lebih baharu (TV LG dari 2016 ke atas).",
+  "update_pc": "{0} perlu dikemas kini untuk menunjukkan terjemahan pada TV ini: kemas kini VI Translator di sana."
  },
  "nl": {
   "enter_code": "Voer deze code in bij VI Translator op je pc of telefoon",
@@ -416,7 +458,9 @@ var STRINGS = {
   "no_picture": "Geen beeld van {0}. Controleer of de console aan staat, of kies een andere ingang.",
   "waiting_source": "Wachten op VI Translator op je telefoon of pc. Houd de app open.",
   "exit": "Afsluiten",
-  "back_again": "Druk nogmaals op Terug om af te sluiten"
+  "back_again": "Druk nogmaals op Terug om af te sluiten",
+  "too_old": "De webOS-versie van deze tv is te oud voor VI Translator. Er is webOS 3 of nieuwer nodig (LG-tv's vanaf 2016).",
+  "update_pc": "{0} heeft een update nodig om vertalingen op deze tv te tonen: werk VI Translator daar bij."
  },
  "pl": {
   "enter_code": "Wpisz ten kod w VI Translator na komputerze lub telefonie",
@@ -435,7 +479,9 @@ var STRINGS = {
   "no_picture": "Brak obrazu z {0}. Sprawdź, czy konsola jest włączona, lub wybierz inne wejście.",
   "waiting_source": "Czekam na VI Translator w telefonie lub na komputerze. Nie zamykaj aplikacji.",
   "exit": "Zakończ",
-  "back_again": "Naciśnij ponownie Wstecz, aby wyjść"
+  "back_again": "Naciśnij ponownie Wstecz, aby wyjść",
+  "too_old": "webOS tego telewizora jest zbyt stary dla VI Translator. Potrzebny jest webOS 3 lub nowszy (telewizory LG od 2016 roku).",
+  "update_pc": "{0} wymaga aktualizacji, aby pokazywać tłumaczenia na tym telewizorze: zaktualizuj tam VI Translator."
  },
  "pt": {
   "enter_code": "Digite este código no VI Translator no seu PC ou celular",
@@ -454,7 +500,9 @@ var STRINGS = {
   "no_picture": "Sem imagem de {0}. Confirma que a consola está ligada, ou escolhe outra entrada.",
   "waiting_source": "Aguardando o VI Translator no seu celular ou PC. Mantenha o app aberto.",
   "exit": "Sair",
-  "back_again": "Pressione Voltar de novo para sair"
+  "back_again": "Pressione Voltar de novo para sair",
+  "too_old": "O webOS desta TV é demasiado antigo para o VI Translator. É preciso webOS 3 ou mais recente (TVs LG a partir de 2016).",
+  "update_pc": "O {0} precisa de uma atualização para mostrar as traduções nesta TV: atualiza lá o VI Translator."
  },
  "pt-BR": {
   "enter_code": "Digite este código no VI Translator no seu PC ou celular",
@@ -473,7 +521,9 @@ var STRINGS = {
   "no_picture": "Sem imagem de {0}. Verifique se o console está ligado ou escolha outra entrada.",
   "waiting_source": "Aguardando o VI Translator no seu celular ou PC. Mantenha o app aberto.",
   "exit": "Sair",
-  "back_again": "Pressione Voltar de novo para sair"
+  "back_again": "Pressione Voltar de novo para sair",
+  "too_old": "O webOS desta TV é antigo demais para o VI Translator. É preciso webOS 3 ou mais recente (TVs LG a partir de 2016).",
+  "update_pc": "{0} precisa de uma atualização para mostrar as traduções nesta TV: atualize o VI Translator nele."
  },
  "ro": {
   "enter_code": "Introdu acest cod în VI Translator pe PC sau telefon",
@@ -492,7 +542,9 @@ var STRINGS = {
   "no_picture": "Nu vine imagine de la {0}. Verifică dacă consola e pornită sau alege altă intrare.",
   "waiting_source": "Se așteaptă VI Translator pe telefon sau PC. Ține aplicația deschisă.",
   "exit": "Ieșire",
-  "back_again": "Apasă din nou Înapoi pentru a ieși"
+  "back_again": "Apasă din nou Înapoi pentru a ieși",
+  "too_old": "webOS-ul acestui televizor este prea vechi pentru VI Translator. Este nevoie de webOS 3 sau mai nou (televizoare LG din 2016 încoace).",
+  "update_pc": "{0} are nevoie de o actualizare ca să afișeze traducerile pe acest televizor: actualizează acolo VI Translator."
  },
  "ru": {
   "enter_code": "Введите этот код в VI Translator на ПК или телефоне",
@@ -511,7 +563,9 @@ var STRINGS = {
   "no_picture": "Нет изображения с {0}. Проверьте, что консоль включена, или выберите другой вход.",
   "waiting_source": "Ожидание VI Translator на телефоне или ПК. Не закрывайте приложение.",
   "exit": "Выход",
-  "back_again": "Нажмите «Назад» ещё раз, чтобы выйти"
+  "back_again": "Нажмите «Назад» ещё раз, чтобы выйти",
+  "too_old": "webOS на этом телевизоре слишком старая для VI Translator. Нужна webOS 3 или новее (телевизоры LG с 2016 года).",
+  "update_pc": "{0} нужно обновить, чтобы показывать переводы на этом телевизоре: обновите там VI Translator."
  },
  "sw": {
   "enter_code": "Weka msimbo huu katika VI Translator kwenye kompyuta au simu yako",
@@ -530,7 +584,9 @@ var STRINGS = {
   "no_picture": "Hakuna picha kutoka {0}. Hakikisha konsoli imewashwa, au chagua ingizo jingine.",
   "waiting_source": "Inasubiri VI Translator kwenye simu au PC yako. Acha programu ikiwa wazi.",
   "exit": "Toka",
-  "back_again": "Bonyeza Nyuma tena ili kutoka"
+  "back_again": "Bonyeza Nyuma tena ili kutoka",
+  "too_old": "webOS ya TV hii ni ya zamani mno kwa VI Translator. Inahitaji webOS 3 au mpya zaidi (TV za LG kuanzia 2016).",
+  "update_pc": "{0} kinahitaji kusasishwa ili kuonyesha tafsiri kwenye TV hii: sasisha VI Translator hapo."
  },
  "ta": {
   "enter_code": "உங்கள் கணினி அல்லது ஃபோனில் VI Translator-இல் இந்தக் குறியீட்டை உள்ளிடவும்",
@@ -549,7 +605,9 @@ var STRINGS = {
   "no_picture": "{0} இலிருந்து படம் வரவில்லை. கன்சோல் இயக்கத்தில் உள்ளதா எனப் பாருங்கள், அல்லது வேறு உள்ளீட்டைத் தேர்ந்தெடுங்கள்.",
   "waiting_source": "உங்கள் ஃபோன் அல்லது PC-யில் VI Translator-க்காகக் காத்திருக்கிறது. ஆப்பைத் திறந்தே வைத்திருங்கள்.",
   "exit": "வெளியேறு",
-  "back_again": "வெளியேற மீண்டும் Back-ஐ அழுத்தவும்"
+  "back_again": "வெளியேற மீண்டும் Back-ஐ அழுத்தவும்",
+  "too_old": "இந்த டிவியின் webOS, VI Translator-க்கு மிகவும் பழையது. இதற்கு webOS 3 அல்லது புதியது தேவை (2016 முதல் வந்த LG டிவிகள்).",
+  "update_pc": "இந்த டிவியில் மொழிபெயர்ப்பைக் காட்ட {0} புதுப்பிக்கப்பட வேண்டும்: அங்கே VI Translator-ஐப் புதுப்பியுங்கள்."
  },
  "te": {
   "enter_code": "మీ PC లేదా ఫోన్‌లో VI Translatorలో ఈ కోడ్‌ను నమోదు చేయండి",
@@ -568,7 +626,9 @@ var STRINGS = {
   "no_picture": "{0} నుండి చిత్రం రావడం లేదు. కన్సోల్ ఆన్‌లో ఉందో చూడండి, లేదా వేరే ఇన్‌పుట్ ఎంచుకోండి.",
   "waiting_source": "మీ ఫోన్ లేదా PCలో VI Translator కోసం వేచి ఉంది. యాప్‌ను తెరిచే ఉంచండి.",
   "exit": "నిష్క్రమించు",
-  "back_again": "నిష్క్రమించడానికి మళ్లీ Back నొక్కండి"
+  "back_again": "నిష్క్రమించడానికి మళ్లీ Back నొక్కండి",
+  "too_old": "ఈ టీవీ webOS, VI Translator కోసం చాలా పాతది. దీనికి webOS 3 లేదా కొత్తది కావాలి (2016 నుండి వచ్చిన LG టీవీలు).",
+  "update_pc": "ఈ టీవీలో అనువాదాలు చూపించడానికి {0} అప్‌డేట్ కావాలి: అక్కడ VI Translator అప్‌డేట్ చేయండి."
  },
  "th": {
   "enter_code": "ใส่รหัสนี้ใน VI Translator บนพีซีหรือโทรศัพท์ของคุณ",
@@ -587,7 +647,9 @@ var STRINGS = {
   "no_picture": "ไม่มีภาพจาก {0} ตรวจสอบว่าเครื่องเกมเปิดอยู่ หรือเลือกอินพุตอื่น",
   "waiting_source": "กำลังรอ VI Translator บนโทรศัพท์หรือพีซีของคุณ เปิดแอปค้างไว้",
   "exit": "ออก",
-  "back_again": "กดย้อนกลับอีกครั้งเพื่อออก"
+  "back_again": "กดย้อนกลับอีกครั้งเพื่อออก",
+  "too_old": "webOS ของทีวีเครื่องนี้เก่าเกินไปสำหรับ VI Translator ต้องใช้ webOS 3 ขึ้นไป (ทีวี LG ตั้งแต่ปี 2016)",
+  "update_pc": "{0} ต้องอัปเดตเพื่อแสดงคำแปลบนทีวีเครื่องนี้ โปรดอัปเดต VI Translator ที่นั่น"
  },
  "tl": {
   "enter_code": "Ilagay ang code na ito sa VI Translator sa iyong PC o phone",
@@ -606,7 +668,9 @@ var STRINGS = {
   "no_picture": "Walang larawan mula sa {0}. Tiyaking naka-on ang console, o pumili ng ibang input.",
   "waiting_source": "Hinihintay ang VI Translator sa iyong phone o PC. Panatilihing bukas ang app.",
   "exit": "Lumabas",
-  "back_again": "Pindutin muli ang Back para lumabas"
+  "back_again": "Pindutin muli ang Back para lumabas",
+  "too_old": "Masyadong luma ang webOS ng TV na ito para sa VI Translator. Kailangan nito ang webOS 3 o mas bago (mga LG TV mula 2016).",
+  "update_pc": "Kailangang i-update ang {0} para maipakita ang mga salin sa TV na ito: i-update doon ang VI Translator."
  },
  "tr": {
   "enter_code": "Bu kodu bilgisayarınızdaki veya telefonunuzdaki VI Translator'a girin",
@@ -625,7 +689,9 @@ var STRINGS = {
   "no_picture": "{0} girişinden görüntü gelmiyor. Konsolun açık olduğundan emin ol ya da başka bir giriş seç.",
   "waiting_source": "Telefonunuzdaki veya bilgisayarınızdaki VI Translator bekleniyor. Uygulamayı açık tutun.",
   "exit": "Çıkış",
-  "back_again": "Çıkmak için Geri'ye tekrar basın"
+  "back_again": "Çıkmak için Geri'ye tekrar basın",
+  "too_old": "Bu televizyonun webOS sürümü VI Translator için çok eski. webOS 3 veya daha yenisi gerekiyor (2016 ve sonrası LG televizyonlar).",
+  "update_pc": "{0} bu televizyonda çevirileri göstermek için güncellenmeli: VI Translator'ı orada güncelle."
  },
  "uk": {
   "enter_code": "Введіть цей код у VI Translator на ПК або телефоні",
@@ -644,7 +710,9 @@ var STRINGS = {
   "no_picture": "Немає зображення з {0}. Перевірте, що консоль увімкнена, або виберіть інший вхід.",
   "waiting_source": "Очікування VI Translator на телефоні або ПК. Не закривайте застосунок.",
   "exit": "Вийти",
-  "back_again": "Натисніть «Назад» ще раз, щоб вийти"
+  "back_again": "Натисніть «Назад» ще раз, щоб вийти",
+  "too_old": "webOS цього телевізора застаріла для VI Translator. Потрібна webOS 3 або новіша (телевізори LG з 2016 року).",
+  "update_pc": "{0} потребує оновлення, щоб показувати переклади на цьому телевізорі: оновіть там VI Translator."
  },
  "ur": {
   "enter_code": "اپنے پی سی یا فون پر VI Translator میں یہ کوڈ درج کریں",
@@ -663,7 +731,9 @@ var STRINGS = {
   "no_picture": "{0} سے تصویر نہیں آ رہی۔ دیکھیں کہ کنسول آن ہے، یا کوئی اور ان پٹ چنیں۔",
   "waiting_source": "آپ کے فون یا PC پر VI Translator کا انتظار ہے۔ ایپ کھلی رکھیں۔",
   "exit": "باہر نکلیں",
-  "back_again": "باہر نکلنے کے لیے دوبارہ Back دبائیں"
+  "back_again": "باہر نکلنے کے لیے دوبارہ Back دبائیں",
+  "too_old": "اس ٹی وی کا webOS، VI Translator کے لیے بہت پرانا ہے۔ اس کے لیے webOS 3 یا نیا چاہیے (2016 اور بعد کے LG ٹی وی)۔",
+  "update_pc": "اس ٹی وی پر ترجمہ دکھانے کے لیے {0} کو اپ ڈیٹ چاہیے: وہاں VI Translator اپ ڈیٹ کریں۔"
  },
  "vi": {
   "enter_code": "Nhập mã này trong VI Translator trên PC hoặc điện thoại",
@@ -682,7 +752,9 @@ var STRINGS = {
   "no_picture": "Không có hình từ {0}. Hãy kiểm tra máy chơi game đã bật, hoặc chọn đầu vào khác.",
   "waiting_source": "Đang chờ VI Translator trên điện thoại hoặc PC của bạn. Hãy giữ ứng dụng mở.",
   "exit": "Thoát",
-  "back_again": "Nhấn Quay lại lần nữa để thoát"
+  "back_again": "Nhấn Quay lại lần nữa để thoát",
+  "too_old": "webOS của TV này quá cũ để chạy VI Translator. Cần webOS 3 trở lên (TV LG từ năm 2016).",
+  "update_pc": "{0} cần cập nhật để hiện bản dịch trên TV này: hãy cập nhật VI Translator ở đó."
  },
  "zh-CN": {
   "enter_code": "在电脑或手机上的 VI Translator 中输入此代码",
@@ -701,7 +773,9 @@ var STRINGS = {
   "no_picture": "{0} 没有画面。请确认游戏机已开启，或选择其他输入源。",
   "waiting_source": "正在等待手机或电脑上的 VI Translator。请保持应用打开。",
   "exit": "退出",
-  "back_again": "再按一次返回键退出"
+  "back_again": "再按一次返回键退出",
+  "too_old": "这台电视的 webOS 版本太旧，无法运行 VI Translator。需要 webOS 3 或更新版本（2016 年及以后的 LG 电视）。",
+  "update_pc": "{0} 需要更新才能在这台电视上显示翻译：请在那里更新 VI Translator。"
  },
  "zh-HK": {
   "enter_code": "在電腦或手機上的 VI Translator 中輸入此代碼",
@@ -720,7 +794,9 @@ var STRINGS = {
   "no_picture": "{0} 沒有畫面。請確認遊戲機已開啟，或選擇其他輸入來源。",
   "waiting_source": "正在等待手機或電腦上的 VI Translator。請讓應用程式保持開啟。",
   "exit": "結束",
-  "back_again": "再按一次返回鍵即可結束"
+  "back_again": "再按一次返回鍵即可結束",
+  "too_old": "這台電視的 webOS 版本太舊，無法執行 VI Translator。需要 webOS 3 或更新版本（2016 年及以後的 LG 電視）。",
+  "update_pc": "{0} 需要更新才能在這台電視上顯示翻譯：請在那裡更新 VI Translator。"
  },
  "zh-TW": {
   "enter_code": "在電腦或手機上的 VI Translator 中輸入此代碼",
@@ -739,6 +815,8 @@ var STRINGS = {
   "no_picture": "{0} 沒有畫面。請確認遊戲機已開啟，或選擇其他輸入來源。",
   "waiting_source": "正在等待手機或電腦上的 VI Translator。請讓應用程式保持開啟。",
   "exit": "結束",
-  "back_again": "再按一次返回鍵即可結束"
+  "back_again": "再按一次返回鍵即可結束",
+  "too_old": "這台電視的 webOS 版本太舊，無法執行 VI Translator。需要 webOS 3 或更新版本（2016 年及以後的 LG 電視）。",
+  "update_pc": "{0} 需要更新才能在這台電視上顯示翻譯：請在那裡更新 VI Translator。"
  }
 };

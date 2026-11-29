@@ -11,7 +11,8 @@
 ## What it does
 
 Shows VI Translator's translations on your LG TV, over the game from your console's HDMI input. It
-needs an LG TV with webOS 5.0 or newer (2020 models and later), with the console plugged into the TV.
+needs an LG TV with webOS 3.0 or newer (2016 models and later; webOS 3 and 4 with an up-to-date
+VI Translator on the PC or phone, see below), with the console plugged into the TV.
 
 ## How it works
 
@@ -77,8 +78,12 @@ The app finds the PC or phone again if the router gives it a new address.
   after a while, which cut the translations off after a few minutes in versions before 1.1.0.
 - **Open it again after the TV turns on:** webOS doesn't let a normal app start by itself. It
   starts on the game's input straight away.
-- **webOS 4 and older can't run it:** VI Translator's TV page needs a newer web engine than they
-  have (Chromium 53 and older).
+- **webOS 3 and 4 (2016–2019 TVs):** their web engine (Chromium 38 and 53) is too old for VI
+  Translator's usual TV page, so the PC or phone serves them a copy made for old browsers. That
+  needs an up-to-date VI Translator on the PC or phone; with an older one the TV says to update it
+  (before 1.1.6 it connected anyway, and the PC or phone showed the TV connecting and dropping over
+  and over). The screen saver settings below are for webOS 5 and newer, so on these TVs it may still
+  come after some minutes without a remote key. webOS 1 and 2 can't run the app: it says so.
 
 ## Install
 
