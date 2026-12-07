@@ -130,7 +130,7 @@ Needs Node.js 18 or newer:
 
 ```sh
 npm install
-npm run build        # dist/vi-translator-webos-tv-<version>.ipk (checks the code for webOS 5 first)
+npm run build        # dist/vi-translator-webos-tv-<version>.ipk and -720p.ipk (checks the code first)
 npm run dev          # try it in a browser without a TV: http://127.0.0.1:8793/?dev=http://127.0.0.1:8793
 npm run inspect      # Chrome DevTools for the app on the TV
 ```
@@ -146,8 +146,15 @@ npm run inspect      # Chrome DevTools for the app on the TV
 
 Pushing a tag `vX.Y.Z` runs `.github/workflows/release.yml`. It checks that the tag looks like
 `v1.2.3` and is newer than the latest release. It then sets the version from the tag (in
-`app/appinfo.json` and both `package.json` files) and builds `vi-translator-webos-tv-X.Y.Z.ipk`.
-Last, it attaches that file to a GitHub Release called "VI Translator for LG webOS TVs X.Y.Z".
+`app/appinfo.json` and both `package.json` files) and builds `vi-translator-webos-tv-X.Y.Z.ipk`
+and `vi-translator-webos-tv-X.Y.Z-720p.ipk`. Last, it attaches both to a GitHub Release called
+"VI Translator for LG webOS TVs X.Y.Z".
+
+The `-720p` package is the same app with a 1280x720 window (`appinfo.json`'s `resolution`, and
+`<html class="r720">`, which scales the screen in `app.css`). It's for the LG Content Store: Seller
+Lounge offers an app on LG's Full HD TVs only with a 1280x720 file. For Developer Mode, install the
+plain one on any TV. `npm run dev -- --720p` serves the page as in that package (open it in a
+1280x720 window).
 
 ```sh
 git tag v1.0.0
