@@ -1,6 +1,7 @@
 # Pushing a tag vX.Y.Z releases version X.Y.Z of the app: vi-translator-webos-tv-X.Y.Z.ipk (the web app
 # and its service, packaged with LG's ares-package), attached to a GitHub Release. It's installed on the
-# TV with Developer Mode (README, "Install").
+# TV with Developer Mode (README, "Install"). Also attached: vi-translator-webos-tv-X.Y.Z-720p.ipk, the
+# same app with a 1280x720 window, which LG Seller Lounge needs to offer the app on Full HD TVs.
 #
 # Same tag rules as the desktop app: the tag must look like v1.2.3 and be newer than the latest release.
 #
@@ -76,8 +77,9 @@ jobs:
 
       - name: The package
         run: |
-          F="dist/vi-translator-webos-tv-$VERSION.ipk"
-          [ -f "$F" ] || { echo "::error::$F wasn't made"; ls -l dist; exit 1; }
+          for F in "dist/vi-translator-webos-tv-$VERSION.ipk" "dist/vi-translator-webos-tv-$VERSION-720p.ipk"; do
+            [ -f "$F" ] || { echo "::error::$F wasn't made"; ls -l dist; exit 1; }
+          done
           ls -l dist
 
       - uses: actions/upload-artifact@v4

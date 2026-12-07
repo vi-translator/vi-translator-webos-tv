@@ -6,7 +6,9 @@
 // - with --mock-pc, a stand-in for VI Translator on the PC on port 8799 (its TV page and tv.json),
 //   which can connect the "TV" too: GET http://127.0.0.1:8799/connect?code=123456 .
 //
-//   node tools/dev.mjs [--mock-pc] [--inputs] [--locale=ar-SA]   (--inputs: pretend the TV says which input is on screen)
+//   node tools/dev.mjs [--mock-pc] [--inputs] [--locale=ar-SA] [--720p]
+//   (--inputs: pretend the TV says which input is on screen; --720p: serve the page as in the 1280x720
+//   package, which tools/build.mjs makes for Full HD TVs: open it in a 1280x720 window)
 import http from "node:http";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import { join, dirname, extname } from "node:path";
@@ -118,6 +120,14 @@ http
       return res.end();
     }
     res.writeHead(200, { "Content-Type": TYPES[extname(file)] || "application/octet-stream" });
+    if (args.includes("--720p") && file === join(root, "app", "index.html")) {
+      // (the same change as tools/build.mjs makes for the 1280x720 package)
+      return res.end(
+        readFileSync(file, "utf8")
+          .replace("<html>", '<html class="r720">')
+          .replace('content="width=1920, height=1080"', 'content="width=1280, height=720"')
+      );
+    }
     res.end(readFileSync(file));
   })
   .listen(DEV_PORT, "127.0.0.1", () => console.log(`App: http://127.0.0.1:${DEV_PORT}/?dev=http://127.0.0.1:${DEV_PORT}`));

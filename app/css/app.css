@@ -392,3 +392,31 @@ button:focus {
   border-color: #fff;
   background: radial-gradient(circle, #fff 45%, transparent 50%);
 }
+
+/*
+ * The 1280x720 package, for LG's Full HD TVs (their apps get a 1280x720 window): tools/build.mjs
+ * builds it with <html class="r720">. The game fills that window (app.js sizes the video to it); the
+ * screen, the lists, the note and the translations are the 1080p ones scaled to two thirds, so the
+ * PC's or phone's TV page lays the translations out exactly as on a 1080p window.
+ */
+.r720,
+.r720 body {
+  width: 1280px;
+  height: 720px;
+}
+
+.r720 #stage,
+.r720 #stage video {
+  width: 1280px;
+  height: 720px;
+}
+
+.r720 #overlay,
+.r720 #panel,
+.r720 #picker,
+.r720 #sourceNote {
+  -webkit-transform: scale(0.6666667);
+  transform: scale(0.6666667);
+  -webkit-transform-origin: 0 0;
+  transform-origin: 0 0;
+}
